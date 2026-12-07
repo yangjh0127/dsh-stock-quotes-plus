@@ -87,6 +87,6 @@
     "eslint": "^9.39.5"
   },
   "dependencies": {
-    "longbridge": "5.4.0"
+    "longbridge": "5.6.1"
   }
 }
